@@ -52,7 +52,7 @@ const Navbar = ({ pageName }: pageName) => {
               />
             </Link>
           ) : (
-            <Link href="/inmo-codero">
+            <Link href="/inmo-cordero">
               <Image
                 src="/images/inmo-logo.svg"
                 width={105}

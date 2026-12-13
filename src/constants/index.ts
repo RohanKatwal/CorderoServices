@@ -12,8 +12,8 @@ export const navLinks = [
   },
   {
     id: 3,
-    title: "INMO CODERO",
-    slug: "/inmo-codero",
+    title: "INMO CORDERO",
+    slug: "/inmo-cordero",
     external: true,
   },
   {
@@ -100,8 +100,8 @@ export const companyOptions = [
     value: "offtarq",
   },
   {
-    label: "INMO CODERO",
-    value: "inmocodero",
+    label: "INMO CORDERO",
+    value: "inmocordero",
   },
   {
     label: "Other",
