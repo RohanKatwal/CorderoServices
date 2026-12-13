@@ -1,7 +1,7 @@
 import InmobiliariaClient from "./InmobiliariaClient";
 
 export const metadata = {
-  title: "Inmo Codero",
+  title: "Inmo Cordero",
   icons: {
     icon: "/images/inmo-logo.ico",
   },
